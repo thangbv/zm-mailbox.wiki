@@ -1,10 +1,12 @@
-> Chạy các lệnh dưới đây
+> Hướng dẫn dựa trên tài liệu gốc của Zimbra tại địa chỉ: https://zimbra.github.io/installguides/latest/single.html
+### `Chạy các lệnh dưới đây`
 * #cd /home>
 * #wget https://files.zimbra.com/downloads/8.8.9_GA/zcs-8.8.9_GA_3019.RHEL6_64.20180809160254.tgz
 (Hoặc truy cập vào https://www.zimbra.com/downloads/zimbra-collaboration-open-source/archives/ để tìm phiên bản khác)
 * #tar xvzf zcs-8.8.9_GA_3019.RHEL6_64.20180809160254.tgz
 * #cd zcs-8.8.9_GA_3019.RHEL6_64.20180809160254
 * #./install.sh
+#### Tham khảo thêm tại mục: https://zimbra.github.io/installguides/latest/single.html#Installing_Zimbra_Collaboration_Software
 ***
 **Tiếp tục xem hình hướng dẫn theo ảnh chi tiết**
 
