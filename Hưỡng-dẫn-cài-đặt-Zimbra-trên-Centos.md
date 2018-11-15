@@ -26,3 +26,5 @@
 * ![Step13](https://i.imgur.com/nOjYps4.jpg)
 
 > `Nếu MTA bị Stop thì nó bị 1 ứng dụng nào khác chiếm mất cổng 25. Hãy dùng hàm  #netstat -ltnp | grep -w ':25' sau đó kill -9 [ID Process]`
+
+> Truy cập mail bằng địa chỉ: https://mydomain:2443. Trang quản trị https://mydomain:7071
