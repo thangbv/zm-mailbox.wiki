@@ -6,4 +6,22 @@
 * #./install.sh
 ***
 **Xem hình hướng dẫn theo ảnh chi tiết**
-![Step1](https://imgur.com/Sv6o4j8)
+
+***
+
+* ![Step1](https://i.imgur.com/Sv6o4j8.jpg)
+* ![Step2](https://i.imgur.com/zzTrcP1.jpg)
+* ![Step3](https://i.imgur.com/IzGUvYN.jpg)
+* ![Step4](https://i.imgur.com/HouxTWd.jpg)
+* ![Step5](https://i.imgur.com/5gEz83B.jpg)
+* ![Step6](https://i.imgur.com/PM4prpU.jpg)
+* ![Step7](https://i.imgur.com/4DKRIg7.jpg)
+* ![Step8](https://i.imgur.com/wS7EEJs.jpg)
+* ![Step9](https://i.imgur.com/uTFMxQi.jpg)
+* ![Step10](https://i.imgur.com/uTFMxQi.jpg)
+* ![Step11](https://i.imgur.com/5PHItW3.jpg)
+* ![Step12](https://i.imgur.com/ksAamjW.jpg)
+* ![Step13](https://i.imgur.com/VGasrGr.jpg)
+* ![Step13](https://i.imgur.com/nOjYps4.jpg)
+
+> `Nếu MTA bị Stop thì nó bị 1 ứng dụng nào khác chiếm mất cổng 25. Hãy dùng hàm  #netstat -ltnp | grep -w ':25' sau đó kill -9 [ID Process]`
