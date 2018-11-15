@@ -12,15 +12,22 @@
 
 ***
 
-* ![Step1](https://i.imgur.com/Sv6o4j8.jpg)
+![Step1](https://i.imgur.com/Sv6o4j8.jpg)
+#### Hệ thống bắt đầu kiểm tra các module của Zimbra trước khi thực hiện cài đặt
 * ![Step2](https://i.imgur.com/zzTrcP1.jpg)
+#### Chọn `Y` để tiếp tục quá trình cài đặt
 * ![Step3](https://i.imgur.com/IzGUvYN.jpg)
+#### Toàn bộ chọn `Y` Riêng chỉ có Zimbra imapd và Dnscache chọn `N`. Cái này mình theo tài liệu gốc của Zimbra chứ cũng không tìm hiểu kỹ về 2 module này.
 * ![Step4](https://i.imgur.com/HouxTWd.jpg)
+#### Tiếp tục chọn `Y` để cài đặt
 * ![Step5](https://i.imgur.com/5gEz83B.jpg)
 * ![Step6](https://i.imgur.com/PM4prpU.jpg)
 * ![Step7](https://i.imgur.com/4DKRIg7.jpg)
+#### Ở bước này hệ thống không tìm tháy bản ghi MX của subdomain nên hỏi chúng ta có muốn chuyển sang domain khác không? Chọn `Y` để thay đổi và nhập vào domain bạn đã trỏ bản ghi MX về server
 * ![Step8](https://i.imgur.com/wS7EEJs.jpg)
+#### Sau khi cài đặt thành công Chọn Phím `1` để cài đặt múi giờ chuẩn về Bangkok.
 * ![Step9](https://i.imgur.com/uTFMxQi.jpg)
+#### Chọn `r` để về menu chính. Sau đó chọn phím `6`, tiếp tục chọn phím `4` để sẻ mật khẩu cho tài khoản admin
 * ![Step10](https://i.imgur.com/uTFMxQi.jpg)
 * ![Step11](https://i.imgur.com/5PHItW3.jpg)
 * ![Step12](https://i.imgur.com/ksAamjW.jpg)
