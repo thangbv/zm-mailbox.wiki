@@ -29,11 +29,13 @@
 * ![Step9](https://i.imgur.com/uTFMxQi.jpg)
 #### Chọn `r` để về menu chính. Sau đó chọn phím `6`, tiếp tục chọn phím `4` để sẻ mật khẩu cho tài khoản admin
 * ![Step10](https://i.imgur.com/uTFMxQi.jpg)
+#### Gõ mật khẩu cần set cho tài khoản
 * ![Step11](https://i.imgur.com/5PHItW3.jpg)
+#### Tiếp tục chọn phím `a` để Apply các thay đổi. Chọn `Y` để lưu cấu hình
 * ![Step12](https://i.imgur.com/ksAamjW.jpg)
 * ![Step13](https://i.imgur.com/VGasrGr.jpg)
+#### Cài đặt thành công, gõ phím bất kỳ để thoát cài đặt
 * ![Step13](https://i.imgur.com/nOjYps4.jpg)
-
 > `Nếu MTA bị Stop thì nó bị 1 ứng dụng nào khác chiếm mất cổng 25. Hãy dùng hàm  #netstat -ltnp | grep -w ':25' sau đó kill -9 [ID Process]`
 
 > Truy cập mail bằng địa chỉ: https://mydomain:2443. Trang quản trị https://mydomain:7071
