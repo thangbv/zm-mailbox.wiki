@@ -36,6 +36,8 @@
 * ![Step13](https://i.imgur.com/VGasrGr.jpg)
 #### Cài đặt thành công, gõ phím bất kỳ để thoát cài đặt
 * ![Step13](https://i.imgur.com/nOjYps4.jpg)
-> `Nếu MTA bị Stop thì nó bị 1 ứng dụng nào khác chiếm mất cổng 25. Hãy dùng hàm  #netstat -ltnp | grep -w ':25' sau đó kill -9 [ID Process]`
+> `Nếu MTA bị Stop thì nó bị 1 ứng dụng nào khác chiếm mất cổng 25. Hãy dùng hàm  #netstat -ltnp | grep -w ':25' sau đó kill -9 [ID Process]` và khởi động lại zmcontrol
 
 > Truy cập mail bằng địa chỉ: https://mydomain:2443. Trang quản trị https://mydomain:7071
+
+_Đây là chia sẻ cá nhân trong quá trình cài đặt Zimbra. Rất mong anh em đóng góp để tài liệu trở nên hoàn chỉnh hơn!_
